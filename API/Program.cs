@@ -1,5 +1,6 @@
 using System;
 using API.Data;
+using API.Entities;
 using Microsoft.EntityFrameworkCore;
 
 
